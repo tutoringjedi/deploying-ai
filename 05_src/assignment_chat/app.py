@@ -142,7 +142,7 @@ def chat(user_message, history):
     history.append({"role": "user", "content": user_message})
     history.append({"role": "assistant", "content": reply})
 
-    return "", format_for_chatbot(history), history
+    return "", format_for_chatbot(history), history 
 
 # ── UI ───────────────────────────────────────────────────────
 with gr.Blocks(title="Professor Neil") as demo:
